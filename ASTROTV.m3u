@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:0, SUN TV HD ASTRO
+https://livestream2.sunnxt.com/19ee29194c4d4fc286c3e697362e60cd/SunTVHDB_IN_index.mpd?|drmScheme=clearkey&drmLicense=3891557f1cb14dedb7545bf52499d748:fb662f742e5f5e0c61a7c1c66d2b019a
+#EXTINF:0, SUN TV  ASTRO 
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2310/default_ott.mpd?|drmScheme=clearkey&drmLicense=83076ff2f68d1764b559c432ab49ca10:ebdf56ba4a3562cc82053a2952975432
+#EXTINF:0, ADHITYA TV ASTRO
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2310/default_ott.mpd?|drmScheme=clearkey&drmLicense=83076ff2f68d1764b559c432ab49ca10:ebdf56ba4a3562cc82053a2952975432
+#EXTINF:0, VIJAY TV ASTRO
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2707/default_ott.mpd?|drmScheme=clearkey&drmLicense=af35608a7d4b13d1158c2ef6d6c1a010:d01c81050dfab309c6be7e60d03c2d82
+#EXTINF:0, COLORS TV ASTRO
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2101/default_ott.mpd?|drmScheme=clearkey&drmLicense=e46354fb39c28e5956bc946ac2a05010:511905bf191474b412b4ec117515a79c
+#EXTINF:0,  SUN NEWS TV ASTRO
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5087/default_ott.mpd?|drmScheme=clearkey&drmLicense=0a171cc1bb90f78820cf25cc55f0ee10:ac08792047218ca2a01f2bbd12d90501
+#EXTINF:0, VELLITHIRAI TV ASTRO
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5073/default_ott.mpd?|drmScheme=clearkey&drmLicense=9c44af8b594b6157f55d3c31bd679c10:c128bbe41e94d15a7f8cc2f6253a54b2
+#EXTINF:0, SUN LIFE TV ASTRO 
+https://livestream.sunnxt.com/6b79451f54284b3fb680fd717ee008dc/SunLifeB_IN_index.mpd?|drmScheme=clearkey&drmLicense=81546df3f41c4a6dbc9a4efc7f2fb626:3928505f4054cf1fa935276fdbe40992
+#EXTINF:0, ZEE THIRAI HD ASTRO
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2311/default_ott.mpd?|drmScheme=clearkey&drmLicense=0d4e3e7dac2d58b93bf819a72fe8d510:667a33f4d5bb3587f2d5209886839eac
